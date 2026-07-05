@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Sitemap: https://softmax.in/sitemap.xml
+
+# Disable admin pages if any
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# Crawl delay for better performance
+Crawl-delay: 1
+
+# Specify clean parameters
+Clean-param: ref /blog/

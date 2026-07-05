@@ -1,0 +1,3 @@
+http://softmax.in/* https://softmax.in/:splat 301!
+https://www.softmax.in/* https://softmax.in/:splat 301!
+https://softmaxtech.netlify.app/* https://softmax.in/:splat 301!

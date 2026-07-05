@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Softmax Technologies – Software Projects</title>
+<meta name="description" content="Explore our portfolio of successful software projects — E-commerce, Food Delivery, Inventory Management and more.">
+<meta name="keywords" content="software portfolio Indore, app development portfolio, web development projects, Softmax portfolio">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://softmax.in/portfolio" />
+<link rel="icon" type="image/png" href="./logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Raleway:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* SAME CSS AS SERVICES PAGE – PASTE THE EXACT SAME STYLE BLOCK FROM SERVICES.HTML HERE */
+:root{--blue:#3b82f6;--blue-b:#60a5fa;--blue-d:#1d4ed8;--cyan:#06b6d4;--r:16px;--rl:24px;--ease:cubic-bezier(.23,1,.32,1);--fh:'Raleway',sans-serif;--fb:'Outfit',sans-serif}
+[data-theme="dark"]{--bg:#050508;--bg2:#0d0d14;--bg3:#12121c;--bg4:#1a1a28;--sf:#16161f;--sf2:#1e1e2e;--bd:rgba(255,255,255,0.06);--bd2:rgba(255,255,255,0.12);--tx:#f1f5f9;--tx2:#94a3b8;--tx3:#64748b;--glow:rgba(59,130,246,0.2);--sh:0 8px 40px rgba(0,0,0,0.5);--nb:rgba(5,5,8,0.88)}
+[data-theme="light"]{--bg:#fff;--bg2:#f8faff;--bg3:#f1f5ff;--bg4:#e8efff;--sf:#fff;--sf2:#f4f7ff;--bd:rgba(59,130,246,0.10);--bd2:rgba(59,130,246,0.20);--tx:#0f172a;--tx2:#475569;--tx3:#94a3b8;--glow:rgba(59,130,246,0.10);--sh:0 8px 40px rgba(59,130,246,0.08);--nb:rgba(255,255,255,0.92)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);overflow-x:hidden;transition:background .35s,color .35s;line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{font-family:var(--fb);cursor:pointer;border:none;background:none}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:var(--blue);border-radius:3px}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+.sec{padding:96px 0}
+.disp{font-family:var(--fh);font-size:clamp(40px,6vw,76px);font-weight:900;line-height:1.05;letter-spacing:-.03em}
+.h2{font-family:var(--fh);font-size:clamp(30px,4vw,50px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.h3{font-family:var(--fh);font-size:clamp(17px,2vw,21px);font-weight:700;letter-spacing:-.01em}
+.grt{background:linear-gradient(135deg,var(--blue-b) 0%,var(--cyan) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:13px 26px;border-radius:12px;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.btn:hover{transform:translateY(-3px)}
+.btn-p{background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;box-shadow:0 6px 24px rgba(59,130,246,.35)}
+.btn-p:hover{box-shadow:0 14px 40px rgba(59,130,246,.5)}
+.btn-g{background:var(--sf2);color:var(--tx);border:1px solid var(--bd2)}
+.btn-g:hover{background:var(--bg4);border-color:var(--blue);color:var(--blue)}
+.btn-client{background:linear-gradient(135deg,#10b981,#059669);color:#fff}
+.btn-career{background:linear-gradient(135deg,#8b5cf6,#7c3aed);color:#fff}
+.btn-app{background:linear-gradient(135deg,#f59e0b,#d97706);color:#fff}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;background:var(--glow);border:1px solid var(--bd2);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-b)}
+.tag{display:inline-flex;padding:3px 10px;border-radius:6px;background:var(--bg4);border:1px solid var(--bd2);font-size:11px;font-weight:600;color:var(--blue-b)}
+.sh{text-align:center;margin-bottom:64px}
+.sh .h2{margin:12px 0 14px}
+.sh p{color:var(--tx2);max-width:580px;margin:0 auto;font-size:16px}
+#nav{position:fixed;top:0;left:0;right:0;z-index:999;background:var(--nb);backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid var(--bd);transition:background .35s,box-shadow .3s}
+#nav.sc{box-shadow:0 4px 32px rgba(0,0,0,.18)}
+.ni{display:flex;align-items:center;justify-content:space-between;padding:13px 24px;max-width:1180px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px}
+.lt{font-family:var(--fh);font-size:20px;font-weight:900;letter-spacing:-.03em;color:var(--tx)}
+.ls{font-size:10px;font-weight:500;color:var(--tx3);letter-spacing:.05em}
+.nl{display:flex;align-items:center;gap:4px}
+.nl a{padding:8px 13px;border-radius:8px;font-size:14px;font-weight:500;color:var(--tx2);transition:color .2s,background .2s}
+.nl a:hover{color:var(--tx);background:var(--sf2)}
+.nl a.active{color:var(--blue-b);background:var(--glow)}
+.nr{display:flex;align-items:center;gap:10px}
+#tb{width:38px;height:38px;border-radius:10px;background:var(--sf2);border:1px solid var(--bd2);color:var(--tx2);font-size:16px;display:flex;align-items:center;justify-content:center;transition:all .2s}
+#tb:hover{background:var(--bg4);color:var(--blue);border-color:var(--blue)}
+#mb{display:none;width:38px;height:38px;border-radius:10px;background:var(--sf2);border:1px solid var(--bd2);color:var(--tx2);font-size:18px;align-items:center;justify-content:center}
+#mm{display:none;padding:14px 24px 20px;border-top:1px solid var(--bd);background:var(--nb)}
+#mm.op{display:flex;flex-direction:column;gap:3px}
+.ml{padding:11px 13px;border-radius:10px;color:var(--tx2);font-weight:500;transition:background .2s,color .2s;display:block}
+.ml:hover{background:var(--sf2);color:var(--tx)}
+.ml.active{color:var(--blue-b);background:var(--glow)}
+#sideMenu{position:fixed;top:0;left:0;bottom:0;width:340px;max-width:85%;z-index:1000;background:var(--bg);transform:translateX(-100%);transition:transform .45s cubic-bezier(.23,1,.32,1);box-shadow:0 0 60px rgba(0,0,0,0.5);padding:24px;display:flex;flex-direction:column;overflow-y:auto;border-right:1px solid var(--bd)}
+#sideMenu.open{transform:translateX(0)}
+#sideMenu .close-btn{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:8px;background:var(--sf2);border:1px solid var(--bd2);color:var(--tx2);font-size:18px;display:flex;align-items:center;justify-content:center;transition:all .2s}
+#sideMenu .close-btn:hover{background:var(--bg4);color:var(--blue);border-color:var(--blue)}
+#sideMenu .menu-link{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:10px;color:var(--tx2);font-weight:500;font-size:14px;transition:all .2s}
+#sideMenu .menu-link:hover{background:var(--sf2);color:var(--tx)}
+#sideMenu .menu-link i{width:20px;text-align:center;color:var(--blue-b)}
+#sideMenu .menu-link.active{background:var(--glow);color:var(--blue-b)}
+#sideMenu .menu-divider{height:1px;background:var(--bd);margin:12px 0}
+#sideMenu .menu-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--tx3);margin:12px 0 6px}
+#sideMenu .footer-links{margin-top:auto;padding-top:16px;border-top:1px solid var(--bd)}
+#sideMenu .footer-links a{display:flex;align-items:center;gap:10px;padding:8px 14px;border-radius:8px;color:var(--tx3);font-size:12px;transition:color .2s}
+#sideMenu .footer-links a:hover{color:var(--tx)}
+#menuOverlay{position:fixed;top:0;left:0;right:0;bottom:0;z-index:999;background:rgba(0,0,0,0.6);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .4s}
+#menuOverlay.show{opacity:1;pointer-events:auto}
+.page-header{background:var(--bg2);padding:140px 0 60px;border-bottom:1px solid var(--bd)}
+.page-header .h2{font-size:clamp(36px,5vw,60px)}
+.page-header p{color:var(--tx2);font-size:18px;max-width:600px;margin-top:12px}
+.portg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.portc{background:var(--sf);border:1px solid var(--bd);border-radius:var(--rl);overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s,border-color .3s;cursor:pointer}
+.portc:hover{transform:translateY(-10px);box-shadow:0 28px 60px rgba(59,130,246,.16);border-color:var(--bd2)}
+.pth{height:170px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.pov{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,5,8,.95) 0%,transparent 55%);opacity:0;transition:opacity .4s;display:flex;align-items:flex-end;padding:18px}
+.portc:hover .pov{opacity:1}
+.pob p{font-size:12px;opacity:.8;margin-bottom:4px;color:#fff}
+.pob a{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);color:#fff;padding:5px 14px;border-radius:7px;font-size:12px;font-weight:600;display:inline-block;margin-top:4px}
+.pbod{padding:20px}
+.pti{font-weight:700;font-size:16px;margin-bottom:5px}
+.pdesc{font-size:13px;color:var(--tx2);margin-bottom:12px;line-height:1.6}
+footer{background:var(--bg2);border-top:1px solid var(--bd);padding:76px 0 0}
+.fg2{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:44px;margin-bottom:56px}
+.fb p{font-size:14px;color:var(--tx3);line-height:1.7;margin:14px 0 20px}
+.socs{display:flex;gap:7px}
+.soc{width:36px;height:36px;border-radius:9px;background:var(--sf);border:1px solid var(--bd2);display:flex;align-items:center;justify-content:center;color:var(--tx3);font-size:14px;transition:all .2s}
+.soc:hover{background:var(--blue);color:#fff;border-color:var(--blue);transform:translateY(-3px)}
+.fct{font-family:var(--fh);font-size:14px;font-weight:800;margin-bottom:18px;color:var(--tx)}
+.fls{display:flex;flex-direction:column;gap:9px}
+.fls a{font-size:13px;color:var(--tx3);transition:color .2s}
+.fls a:hover{color:var(--blue-b)}
+.fbot{border-top:1px solid var(--bd);padding:24px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.fbot p{font-size:12px;color:var(--tx3)}
+.fbot a{color:var(--tx3);transition:color .2s}
+.fbot a:hover{color:var(--blue-b)}
+.wa{position:fixed;bottom:26px;right:26px;z-index:998;width:54px;height:54px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:25px;box-shadow:0 8px 28px rgba(37,211,102,.45);animation:wap 2.5s ease-in-out infinite;transition:transform .2s}
+.wa:hover{transform:scale(1.12);animation:none}
+@keyframes wap{0%,100%{box-shadow:0 8px 28px rgba(37,211,102,.4)}50%{box-shadow:0 8px 48px rgba(37,211,102,.7)}}
+.sr{opacity:0;transform:translateY(26px);transition:opacity .65s var(--ease),transform .65s var(--ease)}
+.sl{opacity:0;transform:translateX(-26px);transition:opacity .65s var(--ease),transform .65s var(--ease)}
+.srr{opacity:0;transform:translateX(26px);transition:opacity .65s var(--ease),transform .65s var(--ease)}
+.sr.in,.sl.in,.srr.in{opacity:1;transform:none}
+@media(max-width:1024px){.portg{grid-template-columns:repeat(2,1fr)}.fg2{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.portg{grid-template-columns:1fr}.fg2{grid-template-columns:1fr}.nl{display:none}#mb{display:flex}.fbot{flex-direction:column;text-align:center}.sec{padding:60px 0}.w{padding:0 16px}}
+@media(min-width:641px){#mb{display:none!important}}
+</style>
+</head>
+<body>
+
+<!-- SIDE MENU -->
+<div id="menuOverlay"></div>
+<div id="sideMenu">
+  <button class="close-btn" id="closeSideMenu"><i class="fas fa-times"></i></button>
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;">
+    <img src="./logo.png" alt="Softmax" width="40" height="40" style="width:40px;height:40px;object-fit:contain;border-radius:8px;">
+    <div><div class="lt" style="font-size:18px;">Softmax</div><div class="ls" style="font-size:9px;">Technologies & IT Services</div></div>
+  </div>
+  <div class="menu-divider"></div>
+  <div class="menu-label">Main Menu</div>
+  <a href="/" class="menu-link"><i class="fas fa-home"></i> Home</a>
+  <a href="/about" class="menu-link"><i class="fas fa-info-circle"></i> About</a>
+  <a href="/services" class="menu-link"><i class="fas fa-cogs"></i> Services</a>
+  <a href="/pricing" class="menu-link"><i class="fas fa-tag"></i> Pricing</a>
+  <a href="/process" class="menu-link"><i class="fas fa-list-ol"></i> Process</a>
+  <a href="/portfolio" class="menu-link active"><i class="fas fa-briefcase"></i> Portfolio</a>
+  <a href="/contact" class="menu-link"><i class="fas fa-envelope"></i> Contact</a>
+  <div class="menu-divider"></div>
+  <div class="menu-label">Quick Links</div>
+  <a href="https://clients.softmax.in" target="_blank" class="menu-link"><i class="fas fa-user"></i> Client Portal</a>
+  <a href="https://careers.softmax.in" target="_blank" class="menu-link"><i class="fas fa-briefcase"></i> Careers</a>
+  <a href="https://apps.softmax.in" target="_blank" class="menu-link"><i class="fas fa-mobile-alt"></i> App Store</a>
+  <a href="https://blog.softmax.in" target="_blank" class="menu-link"><i class="fas fa-blog"></i> Blog</a>
+  <a href="https://ai.softmax.in" target="_blank" class="menu-link"><i class="fas fa-robot"></i> AI Hub</a>
+  <div class="footer-links"><a href="mailto:softmaxdigitals@gmail.com"><i class="fas fa-envelope"></i> softmaxdigitals@gmail.com</a></div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="nav">
+  <div class="ni">
+    <a href="/" class="logo">
+      <img src="./logo.png" alt="Softmax Technologies Logo" width="40" height="40" style="width:40px;height:40px;object-fit:contain;border-radius:8px;">
+      <div><div class="lt">Softmax</div><div class="ls">Technologies & IT Services</div></div>
+    </a>
+    <div class="nl">
+      <a href="/about">About</a>
+      <a href="/services">Services</a>
+      <a href="/pricing">Pricing</a>
+      <a href="/process">Process</a>
+      <a href="/portfolio" class="active">Portfolio</a>
+      <a href="/contact">Contact</a>
+    </div>
+    <div class="nr">
+      <button id="tb" title="Toggle theme"><i class="fas fa-sun" id="ti"></i></button>
+      <button id="mb"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+  <div id="mm">
+    <a href="/about" class="ml">About</a>
+    <a href="/services" class="ml">Services</a>
+    <a href="/pricing" class="ml">Pricing</a>
+    <a href="/process" class="ml">Process</a>
+    <a href="/portfolio" class="ml active">Portfolio</a>
+    <a href="/contact" class="ml">Contact</a>
+    <a href="https://clients.softmax.in" target="_blank" class="btn btn-client" style="margin-top:8px;width:100%;justify-content:center;"><i class="fas fa-user"></i> Client Portal</a>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<section class="page-header">
+  <div class="w">
+    <div class="sr"><div class="pill"><i class="fas fa-briefcase"></i> Our Work</div></div>
+    <h1 class="h2 sr" style="transition-delay:.1s;">Featured <span class="grt">Projects</span></h1>
+    <p class="sr" style="transition-delay:.2s;">Successful deliveries across industries. Hover to see tech stack details.</p>
+  </div>
+</section>
+
+<!-- PORTFOLIO GRID -->
+<section class="sec" style="background:var(--bg);">
+  <div class="w">
+    <div class="portg">
+      <div class="portc sr">
+        <div class="pth" style="background:linear-gradient(135deg,#1d4ed8,#0284c7);"><i class="fas fa-shopping-bag" style="font-size:60px;color:rgba(255,255,255,.22);"></i><div class="pov"><div class="pob"><p>React · Node.js · MongoDB · Razorpay</p><a href="/contact">View Details →</a></div></div></div>
+        <div class="pbod"><div class="pti">E-commerce Platform</div><p class="pdesc">Full online store with payment gateway, inventory management, and analytics dashboard.</p><div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span></div></div>
+      </div>
+      <div class="portc sr" style="transition-delay:.1s;">
+        <div class="pth" style="background:linear-gradient(135deg,#0e7490,#0369a1);"><i class="fas fa-utensils" style="font-size:60px;color:rgba(255,255,255,.22);"></i><div class="pov"><div class="pob"><p>Flutter · Firebase · Google Maps</p><a href="/contact">View Details →</a></div></div></div>
+        <div class="pbod"><div class="pti">Food Delivery App</div><p class="pdesc">Real-time food ordering with GPS tracking, multi-payment support, and restaurant admin panel.</p><div class="tags"><span class="tag">Flutter</span><span class="tag">Firebase</span><span class="tag">Maps</span></div></div>
+      </div>
+      <div class="portc sr" style="transition-delay:.2s;">
+        <div class="pth" style="background:linear-gradient(135deg,#1e40af,#0e7490);"><i class="fas fa-boxes" style="font-size:60px;color:rgba(255,255,255,.22);"></i><div class="pov"><div class="pob"><p>Spring Boot · React · MySQL</p><a href="/contact">View Details →</a></div></div></div>
+        <div class="pbod"><div class="pti">Inventory Management System</div><p class="pdesc">Enterprise system with barcode scanning, multi-branch support, and advanced reporting.</p><div class="tags"><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">MySQL</span></div></div>
+      </div>
+      <div class="portc sr" style="transition-delay:.1s;">
+        <div class="pth" style="background:linear-gradient(135deg,#7c3aed,#6d28d9);"><i class="fas fa-robot" style="font-size:60px;color:rgba(255,255,255,.22);"></i><div class="pov"><div class="pob"><p>Python · FastAPI · OpenAI · LangChain</p><a href="/contact">View Details →</a></div></div></div>
+        <div class="pbod"><div class="pti">AI Chatbot Platform</div><p class="pdesc">Custom AI chatbot with document ingestion, contextual responses, and analytics dashboard.</p><div class="tags"><span class="tag">Python</span><span class="tag">OpenAI</span><span class="tag">FastAPI</span></div></div>
+      </div>
+      <div class="portc sr" style="transition-delay:.2s;">
+        <div class="pth" style="background:linear-gradient(135deg,#0f766e,#0d9488);"><i class="fas fa-hotel" style="font-size:60px;color:rgba(255,255,255,.22);"></i><div class="pov"><div class="pob"><p>Next.js · Node.js · PostgreSQL</p><a href="/contact">View Details →</a></div></div></div>
+        <div class="pbod"><div class="pti">Hotel Management System</div><p class="pdesc">Complete hotel management with booking, check-in/out, billing, and staff management.</p><div class="tags"><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span></div></div>
+      </div>
+      <div class="portc sr" style="transition-delay:.3s;">
+        <div class="pth" style="background:linear-gradient(135deg,#b45309,#d97706);"><i class="fas fa-chart-line" style="font-size:60px;color:rgba(255,255,255,.22);"></i><div class="pov"><div class="pob"><p>React · D3.js · Express · MongoDB</p><a href="/contact">View Details →</a></div></div></div>
+        <div class="pbod"><div class="pti">Analytics Dashboard</div><p class="pdesc">Real-time business analytics with interactive charts, custom reports, and data export.</p><div class="tags"><span class="tag">React</span><span class="tag">D3.js</span><span class="tag">MongoDB</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div style="background:linear-gradient(135deg,var(--blue-d) 0%,#0369a1 100%);padding:60px 0;text-align:center;">
+  <div class="w">
+    <h2 class="h2" style="color:#fff;">Want to See Your Project <span style="color:rgba(255,255,255,.65);">Here?</span></h2>
+    <p style="color:rgba(255,255,255,.82);font-size:17px;max-width:500px;margin:14px auto 30px;">Let's build something great together.</p>
+    <a href="/contact" class="btn btn-w"><i class="fas fa-calendar-alt"></i> Discuss Your Project</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="w">
+    <div class="fg2">
+      <div class="fb">
+        <a href="/" class="logo"><img src="./logo.png" alt="Softmax" width="40" height="40" style="width:40px;height:40px;object-fit:contain;border-radius:8px;"><div><div class="lt">Softmax</div><div class="ls">Technologies & IT Services</div></div></a>
+        <p>Fast, affordable & high-quality software development for businesses of all sizes in Indore, MP.</p>
+        <div class="socs">
+          <a href="https://www.linkedin.com/company/softmax-techno/" target="_blank" class="soc"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.linkedin.com/in/shivamsharmaaitr" target="_blank" class="soc"><i class="fab fa-linkedin"></i></a>
+          <a href="mailto:softmaxdigitals@gmail.com" class="soc"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div><div class="fct">Services</div><div class="fls"><a href="/services">Web Development</a><a href="/services">Mobile Apps</a><a href="/services">E-commerce</a><a href="/services">AI & Automation</a></div></div>
+      <div><div class="fct">Company</div><div class="fls"><a href="/">Home</a><a href="/about">About</a><a href="/pricing">Pricing</a><a href="/contact">Contact</a></div></div>
+      <div><div class="fct">Quick Links</div><div class="fls"><a href="https://clients.softmax.in" target="_blank">Client Portal</a><a href="https://careers.softmax.in" target="_blank">Careers</a><a href="https://apps.softmax.in" target="_blank">App Store</a></div></div>
+    </div>
+    <div class="fbot">
+      <p>© 2026 Softmax Technologies & IT Services, Indore. All rights reserved.</p>
+      <p style="font-size:11px;"><a href="https://softmax.in" style="color:var(--blue-b);">softmax.in</a></p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://whatsapp.com/channel/0029VaS0yjc8qIzuBr9R4p0P" target="_blank" class="wa"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+// THEME
+const H=document.documentElement,tb=document.getElementById('tb'),ti=document.getElementById('ti');
+let dk=true;
+function applyT(d){H.setAttribute('data-theme',d?'dark':'light');ti.className=d?'fas fa-sun':'fas fa-moon';}
+const sv=localStorage.getItem('smT');
+if(sv){dk=sv==='dark';applyT(dk);}else{dk=window.matchMedia('(prefers-color-scheme: dark)').matches;applyT(dk);}
+tb.addEventListener('click',()=>{dk=!dk;applyT(dk);localStorage.setItem('smT',dk?'dark':'light');});
+
+// NAVBAR
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>{nav.classList.toggle('sc',window.scrollY>40);},{passive:true});
+
+// SIDE MENU
+const sideMenu=document.getElementById('sideMenu'),overlay=document.getElementById('menuOverlay');
+const closeBtn=document.getElementById('closeSideMenu'),menuBtn=document.getElementById('mb');
+function openMenu(){sideMenu.classList.add('open');overlay.classList.add('show');document.body.style.overflow='hidden';}
+function closeMenu(){sideMenu.classList.remove('open');overlay.classList.remove('show');document.body.style.overflow='';}
+menuBtn.addEventListener('click',openMenu);
+closeBtn.addEventListener('click',closeMenu);
+overlay.addEventListener('click',closeMenu);
+document.addEventListener('keydown',(e)=>{if(e.key==='Escape')closeMenu();});
+
+// MOBILE DROPDOWN
+const mm=document.getElementById('mm');
+menuBtn.addEventListener('click',(e)=>{e.stopPropagation();mm.classList.toggle('op');});
+
+// SCROLL REVEAL
+const allR=document.querySelectorAll('.sr,.sl,.srr');
+const ro=new IntersectionObserver((en)=>{en.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target);}});},{threshold:0.10,rootMargin:'0px 0px -36px 0px'});
+allR.forEach(el=>ro.observe(el));
+</script>
+</body>
+</html>
